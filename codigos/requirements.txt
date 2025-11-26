@@ -1,0 +1,8 @@
+numpy
+scipy
+librosa
+tensorflow[and-cuda]
+tensorflow_hub
+resampy
+soundfile
+tqdm
